@@ -1,4 +1,4 @@
-**Resources**
+### Resources
 
 * If you don't have one yet, please install a text editor (there are plenty of options, I suggest): www.sublimetext.com/ or https://atom.io/
 
@@ -14,7 +14,7 @@
 
 
 
-**Links to open/free tools and software critique:**
+### Links to open/free tools and software critique:
 
 * https://github.com/toplap/awesome-livecoding (live coding programming resources)
 
