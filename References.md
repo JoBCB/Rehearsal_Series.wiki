@@ -12,8 +12,6 @@
 
 > "Here, ‘live’ refers to the durational, embodied, non-repeatable moment of performance." at [Live Notation:  – Reflections on a Kairotic Practice by Emma Cocker](http://slab.org/tmp/cocker2013.pdf)
 
-***
-
 <br/><br/>
 
 ## Choreography & Code 
