@@ -1,0 +1,28 @@
+**Resources**
+
+* If you don't have one yet, please install a text editor (there are plenty of options, I suggest): www.sublimetext.com/ or https://atom.io/
+
+* We will focus on web programming, for a quick overview on web functionalities and overall syntax check this [link](https://www.w3schools.com/html/html_examples.asp ) and [this one](http://devdocs.io/javascript-function/).
+
+* We will work with the notion of _choreographic coding_ which is an [esoteric programing concept](https://en.wikipedia.org/wiki/Esoteric_programming_language).
+
+* To see an example of how _choreography + coding_ may come together [please visit this link](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html).
+
+***
+
+
+## Links to open/free tools and software critique:
+
+* https://github.com/toplap/awesome-livecoding (live coding programming resources)
+
+* https://toplap.org/ (live coding platform)
+
+* http://opendesignnow.org/index.html (open tools for designers)
+
+* https://myshadow.org/resources (data privacy and ethics)
+
+* https://opensource.org/osd (free and open software/ tools)
+
+* * * https://creative-coding.decontextualize.com/ (javascript/ web console tutorials)
+
+* * * https://gibber.cc/
