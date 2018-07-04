@@ -58,7 +58,7 @@ For video material and further information on post-modern dance here:
 
 * https://opensciencemooc.github.io/site/Resources/#one
 
-* http://constantvzw.org/verlag/ (feminist perspectives)
+* http://constantvzw.org/verlag/
 
 * https://monoskop.org/File:Plant_Sadie_Zeros_and_Ones_Digital_Women_and_the_New_Technoculture_1998.pdf
 
