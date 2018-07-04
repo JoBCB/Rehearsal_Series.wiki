@@ -6,7 +6,8 @@ The Rehearsal Series workshops offer a blueprint for exploring choreographic mea
 
 A critical and exploratory approach to how the human movement, perception and embodiment work may give artistic and programming practices new (and more critical) pointers.
 
-
+</br>
+</br>
 
 ### About the author:
 
