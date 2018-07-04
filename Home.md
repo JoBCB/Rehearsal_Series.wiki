@@ -2,7 +2,7 @@
 
 The Rehearsal Series workshops offer a blueprint for exploring choreographic meaning and notions of embodiment within digital media environments — leading to reflection on programming and being programmed: 
 
-> How can we move away from pre-choreographed environments and move towards building our own choreographies? How can we nd alternatives to xed ways of building space-time conditions within digital spheres? How can we rethinking composition, participation, relations and articulations between bodies and technologies?
+> How can we move away from pre-choreographed environments and move towards building our own choreographies? How can we find alternatives to fixed ways of building space-time conditions within digital spheres? How can we rethinking composition, participation, relations and articulations between bodies and technologies?
 
 A critical and exploratory approach to how the human movement, perception and embodiment work may give artistic and programming practices new (and more critical) pointers.
 
