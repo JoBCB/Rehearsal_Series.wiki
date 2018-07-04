@@ -6,6 +6,8 @@ The Rehearsal Series workshops offer a blueprint for exploring choreographic mea
 
 A critical and exploratory approach to how the human movement, perception and embodiment work may give artistic and programming practices new (and more critical) pointers.
 
+
+
 ### About the author:
 
 My name is [Joana Chicau](http://joanachicau.com/about.html), I am a designer, live coder, researcher with a background in dance. I run a trans-disciplinary [research project](https://jobcb.github.io/) which interweaves media design and web environments with performance and choreographic practices. The project follows Free/Libre Open Source (Floss) models. 
