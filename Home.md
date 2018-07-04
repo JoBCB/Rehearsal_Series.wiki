@@ -14,6 +14,6 @@ Recent work includes an investigation on [Eshkol Wachman Movement Notation](http
 
 Since 2014 I have been integrating different communities within media art/ software studies /critique to create new alternative circuits within the technological sphere of programming languages; and the possible encounters with the sensory-motor structures that regulate our bodies and movements. Recently I started co-organizing [live coding events](https://worm.org/?s=live+coding) with a Q&A between the performers and the audience, which focused on issues of transparency, accessibility, inclusion and gender equality within this practices.
 
-More details on past, present and future happenings please visit [here](https://jobcb.github.io/joana_chicau_cv.pdf) or [follow me here](https://twitter.com/BChicau).
+**More details on past, present and future happenings please visit [here](https://jobcb.github.io/joana_chicau_cv.pdf) or [follow me here](https://twitter.com/BChicau).**
 
 Recently published material on the research project: [an article](https://eyeondesign.aiga.org/dancing-with-the-screen-what-choreography-can-teach-ux-designers/); [an essay](http://2017.xcoax.org/pdf/xCoAx2017-Chicau.pdf) ; [an interview](https://curatingthecontemporary.org/2017/07/03/in-conversation-with-joana-chicau/).
