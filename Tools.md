@@ -8,7 +8,7 @@
 
 * * * https://gibber.cc/
 
-* online recording/ documentation tool: https://guide.webrecorder.io/
+* Online recording/ documentation tool: https://guide.webrecorder.io/
 
 <br/>
 
