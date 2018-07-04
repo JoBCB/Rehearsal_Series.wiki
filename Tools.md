@@ -14,11 +14,7 @@
 
 
 
-
-
-
-
-## Links to open/free tools and software critique:
+**Links to open/free tools and software critique:**
 
 * https://github.com/toplap/awesome-livecoding (live coding programming resources)
 
@@ -33,5 +29,3 @@
 * https://www.bellingcat.com/category/resources/how-tos/ (guides to open source tools)
 
 * https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit (open source verification and investigation tools and methods)
-
-
