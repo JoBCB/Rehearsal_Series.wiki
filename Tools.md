@@ -8,6 +8,11 @@
 
 * To see an example of how _choreography + coding_ may come together [please visit this link](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html).
 
+
+* * * https://creative-coding.decontextualize.com/ (javascript/ web console tutorials)
+
+* * * https://gibber.cc/
+
 ***
 
 
@@ -23,6 +28,8 @@
 
 * https://opensource.org/osd (free and open software/ tools)
 
-* * * https://creative-coding.decontextualize.com/ (javascript/ web console tutorials)
+* https://www.bellingcat.com/category/resources/how-tos/ (guides to open source tools)
 
-* * * https://gibber.cc/
+* https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit (open source verification and investigation tools and methods)
+
+
