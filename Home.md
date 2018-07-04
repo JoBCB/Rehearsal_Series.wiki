@@ -8,7 +8,7 @@ A critical and exploratory approach to how the human movement, perception and em
 
 ### About the author:
 
-My name is Joana Chicau, I am a designer, live coder, researcher with a background in dance. I run a trans-disciplinary [research project](https://jobcb.github.io/) which interweaves media design and web environments with performance and choreographic practices. The project follows Free/Libre Open Source (Floss) models. 
+My name is [Joana Chicau](http://joanachicau.com/about.html), I am a designer, live coder, researcher with a background in dance. I run a trans-disciplinary [research project](https://jobcb.github.io/) which interweaves media design and web environments with performance and choreographic practices. The project follows Free/Libre Open Source (Floss) models. 
 
 Recent work includes an investigation on [Eshkol Wachman Movement Notation](https://joanachicau.x-temporary.org); a [new project on the Japanese dance expression Butoh](https://jobcb.github.io/ways_of_moving/butoh.html) and a project published on the [online VR Internet Moon Gallery](http://internetmoongallery.com/archive/JoanaChicau/Joana.html).
 
