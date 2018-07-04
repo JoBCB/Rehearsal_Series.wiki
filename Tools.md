@@ -12,9 +12,9 @@
 
 * To see an example of how _choreography + coding_ may come together [please visit this link](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html).
 
+<br/><br/>
 
-
-### Links to open/free tools and software critique:
+### Further links:
 
 * https://github.com/toplap/awesome-livecoding (live coding programming resources)
 
