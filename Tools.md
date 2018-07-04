@@ -9,6 +9,7 @@
 * * * https://gibber.cc/
 
 <br/>
+
 * We will work with the notion of _choreographic coding_ which is an [esoteric programing concept](https://en.wikipedia.org/wiki/Esoteric_programming_language).
 
 * To see an example of how _choreography + coding_ may come together [please visit this link](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html).
