@@ -1,0 +1,73 @@
+**Reading List**
+
+
+> "Choreography is the term that presides over a class of ideas: an idea is perhaps in this case a thought or suggestion as to a possible course of action. " at [Choreographic Objects by William Forsythe](http://www.williamforsythe.com/essay.html)
+
+
+> "Algorhythm = Algorithm + Rhythm (...) are  the  timing  effects  of  computation.  Such  processes  are  micro-events,  which  operate  on scales  and  levels  that  are  usually  below  or  beyond  our  perceptual  threshold.  Still,  they  are ubiquitous  and  operate  across  all  aspects  of  our  life. " at [ALGORHYTHMICS - A Diffractive Approach for Understanding Computation by Shintaro Miyazaki](https://irf.fhnw.ch/bitstream/handle/11654/26375/23miyazakiShintaro.pdf?sequence=1)
+
+
+> "Live coding practitioners ask the audience to share the risk and the fascination of live making. By emphasising the risk of such making, these practices deliberately expose the body in flux, the body in constant negotiation with the environment and the instrument, itself in flux." at [The Pontydian Performance, The Performative Layer by Franziska Schroeder](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EF8529949EDC2CC4B47F758A033F9786/S1355771809000247a.pdf/pontydian_performance_the_performative_layer.pdf)
+
+
+> "Here, ‘live’ refers to the durational, embodied, non-repeatable moment of performance." at [Live Notation:  – Reflections on a Kairotic Practice by Emma Cocker](http://slab.org/tmp/cocker2013.pdf)
+
+***
+
+
+## Choreography & Code 
+
+
+* http://blog.sicchio.com/thesis/ (choreographer and live coder)
+
+* http://choreographiccoding.org/ (choreography and technology)
+
+*  http://metabody.eu/ (choreography and technology)
+
+* http://motionbank.org/en/content/scores (dance and data)
+
+* https://fleeimmediately.com/02-danceandcode/dancefloor.html (publication focus on the intersection of dance and code)
+
+
+
+## Choreography & Dance 
+
+For video material and further information on post-modern dance here: 
+
+* http://ubu.com/dance/
+
+* http://olga0.oralsite.be/oralsite/pages/What's_the_Score/?/edit/ (on dance scores and communication)
+
+* http://mindthedance.com/#article/132/dance-notation (on dance scores and performance documentation)
+
+* http://www.choreo-graphic-figures.net/wp-content/uploads/2017/04/Choreo-graphic-Figures_publication_extract.pdf
+
+* http://intermsofperformance.site/keywords/  (dance references and theory)
+
+* http://www.sadlerswells.com/screen/ (video collection)
+
+* http://www.encyclopediedelaparole.org (dance scores and concepts)
+
+* http://www.theconceptbank.org/ (dance scores )
+
+* http://wellcomecollection.org/thinkingwiththebody (theory and practice on choreographic technology)
+
+## Open Source & Feminism 
+
+* http://www.artisopensource.net/research-and-publications/
+
+* https://opensciencemooc.github.io/site/Resources/#one
+
+* http://constantvzw.org/verlag/ (feminist perspectives)
+
+* https://monoskop.org/File:Plant_Sadie_Zeros_and_Ones_Digital_Women_and_the_New_Technoculture_1998.pdf
+
+* http://interfacecritique.net 
+
+* http://reader.lgru.net/pages/index/
+
+* http://www.digitalmanifesto.net/manifestos/ 
+
+* https://metadesigners.org/Glossary
+
+* http://en.flossmanuals.net
