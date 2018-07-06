@@ -63,6 +63,8 @@ For video material and further information on post-modern dance here:
 
 * http://interfacecritique.net 
 
+* https://interfacemanifesto.hangar.org/index.php/Main_Page
+
 * http://reader.lgru.net/pages/index/
 
 * http://www.digitalmanifesto.net/manifestos/ 
