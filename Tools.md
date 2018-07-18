@@ -2,6 +2,8 @@
 
 * If you don't have one yet, please install a text editor (there are plenty of options, I suggest): www.sublimetext.com/ or https://atom.io/
 
+* A general definition of scripts: https://en.wikipedia.org/wiki/Scripting_language
+
 * We will focus on web programming, for a quick overview on web functionalities and overall syntax check this [link](https://www.w3schools.com/html/html_examples.asp ) and [this one](http://devdocs.io/javascript-function/).
 
 * * * https://creative-coding.decontextualize.com/ (javascript/ web console tutorials)
