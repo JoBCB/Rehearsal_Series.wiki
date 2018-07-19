@@ -28,10 +28,14 @@
 
 * http://opendesignnow.org/index.html (open tools for designers)
 
-* https://myshadow.org/resources (data privacy and ethics)
+* https://prepostprint.org/doku.php/en/resources#tools (open tools for designers)
+
+* http://osp.kitchen/tools/ (open tools for designers)
 
 * https://opensource.org/osd (free and open software/ tools)
 
 * https://www.bellingcat.com/category/resources/how-tos/ (guides to open source tools)
+
+* https://myshadow.org/resources (data privacy and ethics)
 
 * https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit (open source verification and investigation tools and methods)
