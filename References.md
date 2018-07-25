@@ -31,7 +31,7 @@
 
 ## Choreography & Dance 
 
-For video material and further information on post-modern dance here: 
+* Chronopolitics of disappearance, dance, Louis XIV, the acquisition of choreography, testimonial power, object-oriented ontologies, choreopolicing, the writing of movement, and selfies. André Lepecki: https://www.macba.cat/en/audio-rwm-andre-lepecki 
 
 * http://ubu.com/dance/
 
