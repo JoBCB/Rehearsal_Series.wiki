@@ -4,7 +4,8 @@
 
 * A general definition of scripts: https://en.wikipedia.org/wiki/Scripting_language
 
-* We will focus on web programming, for a quick overview on web functionalities and overall syntax check this [link](https://www.w3schools.com/html/html_examples.asp ) and [this one](http://devdocs.io/javascript-function/).
+* We will focus on web programming, for a quick overview on web functionalities and overall syntax check this [link](https://www.w3schools.com/html/html_examples.asp ); [this one](http://devdocs.io/javascript-function/) and:
+https://html5.org/
 
 * * * https://creative-coding.decontextualize.com/ (javascript/ web console tutorials)
 
