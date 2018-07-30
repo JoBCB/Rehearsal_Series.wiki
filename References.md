@@ -27,6 +27,8 @@
 
 * https://fleeimmediately.com/02-danceandcode/dancefloor.html (publication focus on the intersection of dance and code)
 
+* http://www.ooooo.be/cryptodance/references.html
+
 
 
 ## Choreography & Dance 
