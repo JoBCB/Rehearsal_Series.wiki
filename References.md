@@ -69,6 +69,8 @@
 
 * http://reader.lgru.net/pages/index/
 
+* http://conversations.tools/
+
 * http://www.digitalmanifesto.net/manifestos/ 
 
 * https://metadesigners.org/Glossary
