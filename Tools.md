@@ -33,6 +33,10 @@ https://html5.org/
 
 * http://osp.kitchen/tools/ (open tools for designers)
 
+* http://designresources.party/ (online design resources)
+
+* http://researchtactics.com/ (a catalogue of research strategies for digital networks)
+
 * https://opensource.org/osd (free and open software/ tools)
 
 * https://www.bellingcat.com/category/resources/how-tos/ (guides to open source tools)
