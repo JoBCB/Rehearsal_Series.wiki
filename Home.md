@@ -1,4 +1,4 @@
-## Welcome to the Rehearsal_Series wiki!
+## Welcome to the < Rehearsal Series: Media Choreographies > wiki!
 
 The Rehearsal Series workshops offer a blueprint for exploring choreographic meaning and notions of embodiment within digital media environments — leading to reflection on programming and being programmed: 
 
