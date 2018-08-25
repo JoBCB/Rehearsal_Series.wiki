@@ -1,5 +1,7 @@
 ## Welcome to the < Rehearsal Series: Media Choreographies > wiki!
 
+![choreographic code example image](https://github.com/JoBCB/Rehearsal_Series/blob/master/Screen%20Shot%202018-01-26%20at%2018.43.21.png)
+
 The Rehearsal Series workshops offer a blueprint for exploring choreographic meaning and notions of embodiment within digital media environments — leading to reflection on programming and being programmed: 
 
 > How can we move away from pre-choreographed environments and move towards building our own choreographies? How can we find alternatives to fixed ways of building space-time conditions within digital and physical spheres? How can we rethinking composition, participation, relations and articulations between bodies and technologies?
