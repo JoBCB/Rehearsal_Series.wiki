@@ -10,6 +10,7 @@ https://html5.org/
 * * * https://creative-coding.decontextualize.com/ (javascript/ web console tutorials)
 
 * * * https://gibber.cc/
+* * * https://hydra-editor-v1.glitch.me
 
 * Online recording/ documentation tool: https://guide.webrecorder.io/
 
