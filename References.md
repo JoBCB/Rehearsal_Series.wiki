@@ -43,23 +43,23 @@
 
 * http://www.choreo-graphic-figures.net/wp-content/uploads/2017/04/Choreo-graphic-Figures_publication_extract.pdf
 
-* http://intermsofperformance.site/keywords/  (dance references and theory)
+* http://intermsofperformance.site/keywords (dance references and theory)
 
-* http://www.sadlerswells.com/screen/ (video collection)
+* http://www.sadlerswells.com/screen (video collection)
 
 * http://www.encyclopediedelaparole.org (dance scores and concepts)
 
-* http://www.theconceptbank.org/ (dance scores )
+* http://www.theconceptbank.org (dance scores )
 
 * http://wellcomecollection.org/thinkingwiththebody (theory and practice on choreographic technology)
 
-## Open Source & Feminism 
+## Open Source Design Technologies and Theory 
 
-* http://www.artisopensource.net/research-and-publications/
+* http://www.artisopensource.net/research-and-publications
 
 * https://opensciencemooc.github.io/site/Resources/#one
 
-* http://constantvzw.org/verlag/
+* http://constantvzw.org/verlag
 
 * https://monoskop.org/File:Plant_Sadie_Zeros_and_Ones_Digital_Women_and_the_New_Technoculture_1998.pdf
 
@@ -67,11 +67,13 @@
 
 * https://interfacemanifesto.hangar.org/index.php/Main_Page
 
-* http://reader.lgru.net/pages/index/
+* https://www.therodina.com/action-to-surface
 
-* http://conversations.tools/
+* http://reader.lgru.net/pages/index
 
-* http://www.digitalmanifesto.net/manifestos/ 
+* http://conversations.tools
+
+* http://www.digitalmanifesto.net/manifestos
 
 * https://metadesigners.org/Glossary
 
