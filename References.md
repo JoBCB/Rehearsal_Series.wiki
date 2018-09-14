@@ -53,11 +53,13 @@
 
 * http://wellcomecollection.org/thinkingwiththebody (theory and practice on choreographic technology)
 
-## Open Source Design Technologies and Theory 
+## Open Source Design, Technologies and Theory 
 
 * http://www.artisopensource.net/research-and-publications
 
 * https://opensciencemooc.github.io/site/Resources/#one
+
+* https://autonomy.datasociety.net/publications/
 
 * http://constantvzw.org/verlag
 
