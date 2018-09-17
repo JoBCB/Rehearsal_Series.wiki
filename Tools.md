@@ -7,10 +7,10 @@
 * We will focus on web programming, for a quick overview on web functionalities and overall syntax check this [link](https://www.w3schools.com/html/html_examples.asp ); [this one](http://devdocs.io/javascript-function/) and:
 https://html5.org/
 
+* * * https://teletype.atom.io/#getting-started  (collaborative writing)
 * * * https://creative-coding.decontextualize.com/ (javascript/ web console tutorials)
-
-* * * https://gibber.cc/
-* * * https://hydra-editor-v1.glitch.me
+* * * https://gibber.cc/ + http://charlie-roberts.com/gibber/gibber-lib-js/ 
+* * * https://github.com/ojack/hydra + https://hydra-editor-v1.glitch.me/ 
 
 * Online recording/ documentation tool: https://guide.webrecorder.io/
 
