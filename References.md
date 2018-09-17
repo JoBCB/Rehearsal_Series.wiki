@@ -80,3 +80,6 @@
 * https://metadesigners.org/Glossary
 
 * http://en.flossmanuals.net
+
+
+** http://eightycolumn.net/ (a network of artists, musicians and designers using, teaching, learning, writing free software as part of their practice)
