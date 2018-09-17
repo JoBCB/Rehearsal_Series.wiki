@@ -28,17 +28,19 @@ https://html5.org/
 
 * https://toplap.org/ (live coding platform)
 
-* http://opendesignnow.org/index.html (open tools for designers)
+* http://opendesignnow.org/index.html (open design tools)
 
-* https://prepostprint.org/doku.php/en/resources#tools (open tools for designers)
+* https://prepostprint.org/doku.php/en/resources#tools (open tools for graphic designers)
 
-* http://osp.kitchen/tools/ (open tools for designers)
+* http://osp.kitchen/tools/ (open tools for graphic designers)
 
 * http://designresources.party/ (online design resources)
 
 * http://researchtactics.com/ (a catalogue of research strategies for digital networks)
 
-* https://opensource.org/osd (free and open software/ tools)
+* https://github.com/kosmos/awesome-generative-art (list of programming tools and theory)
+
+* https://opensource.org/osd (free and open software)
 
 * https://www.bellingcat.com/category/resources/how-tos/ (guides to open source tools)
 
