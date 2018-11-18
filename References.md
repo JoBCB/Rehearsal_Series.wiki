@@ -83,6 +83,8 @@
 
 * http://en.flossmanuals.net
 
+** further references: http://v2.nl/events/open-systems/
+
 ** https://en.m.wikipedia.org/wiki/Faces_(online_community)
 
 ** http://eightycolumn.net/ (a network of artists, musicians and designers using, teaching, learning, writing free software as part of their practice)
