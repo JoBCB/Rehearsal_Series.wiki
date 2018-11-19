@@ -28,6 +28,8 @@ https://html5.org/
 
 * https://toplap.org/ (live coding platform)
 
+* https://jsbooks.revolunet.com/ (free books on JavaScript)
+
 * http://opendesignnow.org/index.html (open design tools)
 
 * https://prepostprint.org/doku.php/en/resources#tools (open tools for graphic designers)
