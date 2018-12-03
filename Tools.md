@@ -44,8 +44,12 @@ https://html5.org/
 
 * https://opensource.org/osd (free and open software)
 
+* https://theodi.org/service/tools-resources/ (open data institute)
+
 * https://www.bellingcat.com/category/resources/how-tos/ (guides to open source tools)
 
 * https://myshadow.org/resources (data privacy and ethics)
+
+* https://beautifultrouble.org/resources/ (films, books, resources)
 
 * https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit (open source verification and investigation tools and methods)
