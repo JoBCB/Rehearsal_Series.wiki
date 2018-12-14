@@ -13,6 +13,7 @@ https://html5.org/
 * * * https://github.com/ojack/hydra + https://hydra-editor-v1.glitch.me/ 
 
 * Online recording/ documentation tool: https://guide.webrecorder.io/
+* Links to open source libraries: https://libraries.io/
 
 <br/>
 
