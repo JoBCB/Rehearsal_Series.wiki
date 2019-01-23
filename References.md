@@ -83,6 +83,8 @@
 
 * http://en.flossmanuals.net
 
+* https://sobtec.gitbooks.io/sobtec2/content/en/
+
 ** further references: http://v2.nl/events/open-systems/
 
 ** https://en.m.wikipedia.org/wiki/Faces_(online_community)
