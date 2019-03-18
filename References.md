@@ -63,6 +63,8 @@
 
 * http://constantvzw.org/verlag
 
+* http://www.data-browser.net/ 
+
 * https://monoskop.org/File:Plant_Sadie_Zeros_and_Ones_Digital_Women_and_the_New_Technoculture_1998.pdf
 
 * https://www.memoryoftheworld.org/blog/cat/catalog/
