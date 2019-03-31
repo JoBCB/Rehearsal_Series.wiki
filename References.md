@@ -73,6 +73,10 @@
 
 * https://interfacemanifesto.hangar.org/index.php/Main_Page
 
+* https://feministinternet.org/
+
+* https://tools.ietf.org/html/draft-guerra-feminism-00
+
 * https://www.therodina.com/action-to-surface
 
 * http://reader.lgru.net/pages/index
