@@ -14,6 +14,8 @@
 
 <br/><br/>
 
+> A reflection on programming languages; live coding systems; free and open software: http://www.metamute.org/editorial/articles/all-problems-notation-will-be-solved-masses-0
+
 ## Choreography & Code 
 
 
