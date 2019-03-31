@@ -77,6 +77,8 @@
 
 * http://reader.lgru.net/pages/index
 
+* http://poeticcomputation.info/chapters/ch.1/
+
 * http://conversations.tools
 
 * http://www.digitalmanifesto.net/manifestos
