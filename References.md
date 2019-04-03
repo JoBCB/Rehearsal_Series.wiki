@@ -12,6 +12,8 @@
 
 > "Here, ‘live’ refers to the durational, embodied, non-repeatable moment of performance." at [Live Notation:  – Reflections on a Kairotic Practice by Emma Cocker](http://slab.org/tmp/cocker2013.pdf)
 
+> "Intervention in more obviously material hegemonies is just as crucial as intervention in digital and cultural ones. Changes to the built environment harbour some of the most significant possibilities in the reconfiguration of the horizons of women and queers. As the embodiment of ideological constellations, the production of space and the decisions we make for its organization are ultimately articulations about 'us' and reciprocally, how a 'we' can be articulated. With the potential to foreclose, restrict, or open up future social conditions, xenofeminists must become attuned to the language of architecture as a vocabulary for collective choreo-graphy–the coordinated writing of space." [LaboriaCuboniks 0x14](http://www.laboriacuboniks.net/#carry/2)
+
 <br/><br/>
 
 > A reflection on programming languages; live coding systems; free and open software: http://www.metamute.org/editorial/articles/all-problems-notation-will-be-solved-masses-0
@@ -55,13 +57,9 @@
 
 * http://wellcomecollection.org/thinkingwiththebody (theory and practice on choreographic technology)
 
-## Open Source Design, Technologies and Theory 
 
-* http://www.artisopensource.net/research-and-publications
 
-* https://opensciencemooc.github.io/site/Resources/#one
-
-* https://autonomy.datasociety.net/publications/
+## Feminism; Open Source; Technologies and Theory 
 
 * http://constantvzw.org/verlag
 
@@ -86,6 +84,16 @@
 * http://poeticcomputation.info/chapters/ch.1/
 
 * http://conversations.tools
+
+
+
+## More on Open Source Design, Technologies and Theory 
+
+* http://www.artisopensource.net/research-and-publications
+
+* https://opensciencemooc.github.io/site/Resources/#one
+
+* https://autonomy.datasociety.net/publications/
 
 * http://www.digitalmanifesto.net/manifestos
 
