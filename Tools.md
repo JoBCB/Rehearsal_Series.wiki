@@ -45,6 +45,8 @@ https://html5.org/
 
 * https://opensource.org/osd (free and open software)
 
+* https://riseup.net/en/security/resources/radical-servers 
+
 * https://theodi.org/service/tools-resources/ (open data institute)
 
 * https://www.bellingcat.com/category/resources/how-tos/ (guides to open source tools)
