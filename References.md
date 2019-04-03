@@ -35,7 +35,7 @@
 
 
 
-## Choreography & Dance 
+## More on Choreography & Dance 
 
 * Chronopolitics of disappearance, dance, Louis XIV, the acquisition of choreography, testimonial power, object-oriented ontologies, choreopolicing, the writing of movement, and selfies. André Lepecki: https://www.macba.cat/en/audio-rwm-andre-lepecki 
 
@@ -71,7 +71,7 @@
 
 * http://interfacecritique.net 
 
-* https://interfacemanifesto.hangar.org/index.php/Main_Page
+* https://crit.hangar.org/toolbox/ & https://interfacemanifesto.hangar.org/index.php/Main_Page
 
 * https://feministinternet.org/
 
