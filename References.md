@@ -59,7 +59,7 @@
 
 
 
-## Feminism; Open Source; Technologies and Theory 
+## Feminism; Graphic Design; Open Source; Technologies and Theory 
 
 * http://constantvzw.org/verlag
 
@@ -85,6 +85,7 @@
 
 * http://conversations.tools
 
+* https://www.aiga.org/medalist-murielcooper/
 
 
 ## More on Open Source Design, Technologies and Theory 
