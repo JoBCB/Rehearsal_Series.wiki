@@ -39,6 +39,8 @@
 
 * Chronopolitics of disappearance, dance, Louis XIV, the acquisition of choreography, testimonial power, object-oriented ontologies, choreopolicing, the writing of movement, and selfies. André Lepecki: https://www.macba.cat/en/audio-rwm-andre-lepecki 
 
+* The Earliest Known Dance Notation: http://www.historyofinformation.com/expanded.php?cat=93
+
 * http://ubu.com/dance/
 
 * http://olga0.oralsite.be/oralsite/pages/What's_the_Score/?/edit/ (on dance scores and communication)
