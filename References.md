@@ -21,43 +21,46 @@
 ## Choreography & Code 
 
 
-* http://blog.sicchio.com/thesis/ (choreographer and live coder)
+* [Research project by K. Sichio choreographer and live coder](http://blog.sicchio.com/thesis/)
 
-* http://choreographiccoding.org/ (choreography and technology)
+* [Community and projects on choreography and technology](http://choreographiccoding.org/)
 
-*  http://metabody.eu/ (choreography and technology)
+* [Community and projects on choreography and technology](http://metabody.eu/)
 
-* http://motionbank.org/en/content/scores (dance and data)
+* [Dance and data](http://motionbank.org/en/content/scores)
 
-* https://fleeimmediately.com/02-danceandcode/dancefloor.html (publication focus on the intersection of dance and code)
+* [Publication focus on the intersection of dance and code](https://fleeimmediately.com/02-danceandcode/dancefloor.html)
 
-* http://www.ooooo.be/cryptodance/references.html
+* [Crypto Dance](http://www.ooooo.be/cryptodance/references.html)
 
 
 
 ## More on Choreography & Dance 
 
-* Chronopolitics of disappearance, dance, Louis XIV, the acquisition of choreography, testimonial power, object-oriented ontologies, choreopolicing, the writing of movement, and selfies. André Lepecki: https://www.macba.cat/en/audio-rwm-andre-lepecki 
+* Chronopolitics of disappearance, dance, Louis XIV, the acquisition of choreography, testimonial power, object-oriented ontologies, choreopolicing, the writing of movement, and selfies. [André Lepecki](https://www.macba.cat/en/audio-rwm-andre-lepecki)
 
-* The Earliest Known Dance Notation: http://www.historyofinformation.com/expanded.php?cat=93
+* [The Earliest Known Dance Notation](http://www.historyofinformation.com/expanded.php?cat=93)
 
-* http://ubu.com/dance/
+* [On dance scores and communication](http://olga0.oralsite.be/oralsite/pages/What's_the_Score/?/edit/)
 
-* http://olga0.oralsite.be/oralsite/pages/What's_the_Score/?/edit/ (on dance scores and communication)
+* [PROPOSITIONS: To dance differently by Michael Klien, 2012](https://www.culturebot.org/wp-content/uploads/2013/07/Klien_propositions.pdf) 
 
-* http://mindthedance.com/#article/132/dance-notation (on dance scores and performance documentation)
+* [On dance scores and performance documentation](http://mindthedance.com/#article/132/dance-notation)
 
-* http://www.choreo-graphic-figures.net/wp-content/uploads/2017/04/Choreo-graphic-Figures_publication_extract.pdf
+* [On movement notation](http://www.choreo-graphic-figures.net/wp-content/uploads/2017/04/Choreo-graphic-Figures_publication_extract.pdf)
 
-* http://intermsofperformance.site/keywords (dance references and theory)
+* [Dance scores and concepts](http://www.encyclopediedelaparole.org)
 
-* http://www.sadlerswells.com/screen (video collection)
+* [Dance references and theory](http://intermsofperformance.site/keywords)
 
-* http://www.encyclopediedelaparole.org (dance scores and concepts)
+* [Theory and practice on choreographic technology](http://wellcomecollection.org/thinkingwiththebody)
 
-* http://www.theconceptbank.org (dance scores )
+* [Dance scores](http://www.theconceptbank.org)
 
-* http://wellcomecollection.org/thinkingwiththebody (theory and practice on choreographic technology)
+* [Dance video repository](http://ubu.com/dance/)
+
+* [Video collection](http://www.sadlerswells.com/screen)
+
 
 
 
