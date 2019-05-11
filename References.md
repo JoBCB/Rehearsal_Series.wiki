@@ -76,6 +76,8 @@
 
 * http://interfacecritique.net 
 
+* https://en.gendersec.train.tacticaltech.org/
+
 * https://crit.hangar.org/toolbox/ & https://interfacemanifesto.hangar.org/index.php/Main_Page
 
 * https://feministinternet.org/
