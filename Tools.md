@@ -1,16 +1,15 @@
 ### Resources
 
-* If you don't have one yet, please install a text editor (there are plenty of options, I suggest): www.sublimetext.com/ or https://atom.io/
+* If you don't have one yet, install a text editor (there are plenty of options, I suggest): www.sublimetext.com/ or https://atom.io/
 
 * A general definition of scripts: https://en.wikipedia.org/wiki/Scripting_language
 
-* We will focus on web programming, for a quick overview on web functionalities and overall syntax check this [link](https://www.w3schools.com/html/html_examples.asp ); [this one](http://devdocs.io/javascript-function/) and:
-https://html5.org/
+* For an overview on web functionalities and overall syntax check the links: [HTML starter](https://glitch.com/~html-starter); [from W3 Schools](https://www.w3schools.com/html/html_examples.asp); [DevDocs](http://devdocs.io/javascript-function/); [HTML5](https://html5.org/); [Javascripting](https://glitch.com/edit/#!/javascripting?path=README.md:1:0).
 
-* * * https://teletype.atom.io/#getting-started  (collaborative writing)
-* * * https://creative-coding.decontextualize.com/ (javascript/ web console tutorials)
-* * * https://gibber.cc/ + http://charlie-roberts.com/gibber/gibber-lib-js/ 
-* * * https://github.com/ojack/hydra + https://hydra-editor-v1.glitch.me/ 
+* * * https://teletype.atom.io/#getting-started  (collaborative writing tool)
+* * * https://creative-coding.decontextualize.com/ (Javascript on web console — tutorials)
+* * * https://gibber.cc/ + http://charlie-roberts.com/gibber/gibber-lib-js/  (online live coding tool)
+* * * https://github.com/ojack/hydra + https://hydra-editor-v1.glitch.me/  (online live coding tool)
 
 * Online recording/ documentation tool: https://guide.webrecorder.io/
 * Links to open source libraries: https://libraries.io/
