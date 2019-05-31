@@ -38,6 +38,8 @@
 
 * http://designresources.party/ (online design resources)
 
+* https://nathanschneider.info/open-work/ (repository of open tools)
+
 * http://researchtactics.com/ (a catalogue of research strategies for digital networks)
 
 * https://github.com/kosmos/awesome-generative-art (list of programming tools and theory)
