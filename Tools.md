@@ -8,8 +8,9 @@
 
 * * * https://teletype.atom.io/#getting-started  (collaborative writing tool)
 * * * https://creative-coding.decontextualize.com/ (Javascript on web console — tutorials)
-* * * https://gibber.cc/ + http://charlie-roberts.com/gibber/gibber-lib-js/  (online live coding tool)
-* * * https://github.com/ojack/hydra + https://hydra-editor-v1.glitch.me/  (online live coding tool)
+* * * https://gibber.cc/ + http://charlie-roberts.com/gibber/gibber-lib-js/  (online live coding tool 3D and other visual possibilities)
+* * * https://github.com/ojack/hydra + https://hydra-editor-v1.glitch.me/  (online live coding tool visuals based)
+* * * https://livecodingyoutube.github.io/ (online live coding tool using youtube visuals)
 
 * Online recording/ documentation tool: https://guide.webrecorder.io/
 * Links to open source libraries: https://libraries.io/
