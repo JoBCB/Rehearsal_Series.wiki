@@ -31,6 +31,8 @@
 
 * https://jsbooks.revolunet.com/ (free books on JavaScript)
 
+* https://www.shadertoy.com/ (scripts and resources on shaders)
+
 * http://opendesignnow.org/index.html (open design tools)
 
 * https://prepostprint.org/doku.php/en/resources#tools (open tools for graphic designers)
