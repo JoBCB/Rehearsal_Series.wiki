@@ -60,3 +60,5 @@
 * https://beautifultrouble.org/resources/ (films, books, resources)
 
 * https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit (open source verification and investigation tools and methods)
+
+* https://beautifulrising.org/resources/other (resources on activism, digital security and movement media)
