@@ -111,6 +111,8 @@
 
 * https://sobtec.gitbooks.io/sobtec2/content/en/
 
+** books, libraries, theory resources: http://pzwiki.wdka.nl/mediadesign/Interfacing_the_law#Resources
+
 ** further references: http://v2.nl/events/open-systems/
 
 ** https://en.m.wikipedia.org/wiki/Faces_(online_community)
