@@ -99,6 +99,8 @@
 
 * http://www.artisopensource.net/research-and-publications
 
+* http://www.openculture.com/
+
 * https://opensciencemooc.github.io/site/Resources/#one
 
 * https://autonomy.datasociety.net/publications/
@@ -111,12 +113,12 @@
 
 * https://sobtec.gitbooks.io/sobtec2/content/en/
 
-** books, libraries, theory resources: http://pzwiki.wdka.nl/mediadesign/Interfacing_the_law#Resources
+* books, libraries, theory resources: http://pzwiki.wdka.nl/mediadesign/Interfacing_the_law#Resources
 
-** further references: http://v2.nl/events/open-systems/
+* further references: http://v2.nl/events/open-systems/
 
-** https://en.m.wikipedia.org/wiki/Faces_(online_community)
+* https://en.m.wikipedia.org/wiki/Faces_(online_community)
 
-** list of manifestos: https://github.com/greyscalepress/manifestos/tree/master/content/manifestos
+* list of manifestos: https://github.com/greyscalepress/manifestos/tree/master/content/manifestos
 
-** http://eightycolumn.net/ (a network of artists, musicians and designers using, teaching, learning, writing free software as part of their practice)
+* http://eightycolumn.net/ (a network of artists, musicians and designers using, teaching, learning, writing free software as part of their practice)
