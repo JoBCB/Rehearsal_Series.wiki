@@ -1,8 +1,8 @@
 ## Feminism Open Source Technologies and Design 
 
-* [http://constantvzw.org/verlag](Constant Collective)
+* [Constant Collective](http://constantvzw.org/verlag)
 
-* [http://www.data-browser.net/](Data Browser)
+* (http://www.data-browser.net/)[Data Browser]
 
 * [http://interfacecritique.net](Interface Critique)
 
