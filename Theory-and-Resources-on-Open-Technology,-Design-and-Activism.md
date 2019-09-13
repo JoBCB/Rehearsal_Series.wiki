@@ -12,7 +12,7 @@
 
 * [Interface Manifesto](https://crit.hangar.org/toolbox/)
 
-* [Feminist Internet](https://feministinternet.org/]
+* [Feminist Internet](https://feministinternet.org/)
 
 * [Poetic Computation](http://poeticcomputation.info/chapters/ch.1/)
 
