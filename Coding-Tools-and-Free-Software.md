@@ -1,15 +1,21 @@
 ### Resources
 
-* If you don't have one yet, install a text editor (there are plenty of options, I suggest): www.sublimetext.com/ or https://atom.io/
-
-* A general definition of scripts: https://en.wikipedia.org/wiki/Scripting_language
+##Web Programming
 
 * For an overview **on web functionalities** and overall syntax check the links: [HTML starter](https://glitch.com/~html-starter); [from W3 Schools](https://www.w3schools.com/html/html_examples.asp); [DevDocs](http://devdocs.io/javascript-function/); [HTML5](https://html5.org/); [Javascripting](https://glitch.com/edit/#!/javascripting?path=README.md:1:0).
+
+* [Free books on JavaScript](https://jsbooks.revolunet.com/)
 
 **Code editors and collaborative collaborative programming environments**
 * * * [Atom](https://atom.io/) or [Sublime Text](https://www.sublimetext.com/);
 * * * [Collaborative writing appi part of ATOM](https://teletype.atom.io/) 
 * * * [Web based collaborative programming environment ](https://glitch.com/create)
+
+##Live Coding
+
+* [Live coding programming resources](https://github.com/toplap/awesome-livecoding)
+
+* [Live coding hub](https://toplap.org/)
 
 **Web-based Live Coding Tools**
 
@@ -18,57 +24,53 @@
 * * * [Online live coding tool visuals based](https://hydra-editor-v1.glitch.me/)
 * * * [Online live coding tool using youtube visuals](https://livecodingyoutube.github.io/)
 * * * [Online and "on-the-fly" 3D visuals ](https://livecodelab.net/)
+* * * [Scripts and resources on shaders](https://www.shadertoy.com/)
+* * * [List of programming tools and theory on generative art](https://github.com/kosmos/awesome-generative-art)
 
-**Other:**
+* * * [Glossary on choreo-graphic-coding for the web console](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html)
+
+* [Archive on Net Art](https://anthology.rhizome.org)
 * [Online recording/ documentation too](https://guide.webrecorder.io/)
+
+
+
+##Open Source Design Tools
+
+* [Open tools for graphic designers](https://prepostprint.org/doku.php/en/resources#tools) and [Open source publishing tools](http://osp.kitchen/tools/)
+
+* [Free fonts by woman designers](http://design-research.be/by-womxn/) and [Free fonts manifesto](http://www.designwritingresearch.org/free_fonts.html)
+
+
+
+###Further links:
+
 * [Links to a collection of open source libraries](https://libraries.io/)
 
-<br/>
+* [Various online design resources](http://designresources.party/)
 
-* [esoteric programing concept](https://en.wikipedia.org/wiki/Esoteric_programming_language).
+* [Study cases on open design](http://opendesignnow.org/index.html)
 
-* an example of how _choreography + coding_ may come together [please visit this link](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html).
+* [Repository of open tools](https://nathanschneider.info/open-work/)
 
-<br/><br/>
+* [Open data institute](https://theodi.org/service/tools-resources/)
 
-### Further links:
 
-* https://github.com/toplap/awesome-livecoding (live coding programming resources)
+###FLOSS definitions:
 
-* https://toplap.org/ (live coding platform)
+* [Open source definitions and licenses](https://opensource.org/licenses)
+* [CopyLeft](https://www.copyleft.org/)
+* [CC — creative commons](https://creativecommons.org/licenses/)
 
-* https://jsbooks.revolunet.com/ (free books on JavaScript)
+###FLOSS and Activism:
 
-* https://www.shadertoy.com/ (scripts and resources on shaders)
+* [Guides to open source tools for researchers by Bellingcat](https://www.bellingcat.com/category/resources/how-tos/)
 
-* http://opendesignnow.org/index.html (open design tools)
+* [Collection of open-source tools, apps and services by Tactical Tech](https://myshadow.org/resources)
 
-* https://prepostprint.org/doku.php/en/resources#tools (open tools for graphic designers)
+* [Radical servers](https://riseup.net/en/security/resources/radical-servers )
 
-* http://osp.kitchen/tools/ (open tools for graphic designers)
+* [Toolbox for revolution — films, books, resources](https://beautifultrouble.org/resources/)
 
-* http://www.designwritingresearch.org/free_fonts.html (free fonts)
+* [Open source verification and investigation tools and methods](https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit)
 
-* http://designresources.party/ (online design resources)
-
-* https://nathanschneider.info/open-work/ (repository of open tools)
-
-* http://researchtactics.com/ (a catalogue of research strategies for digital networks)
-
-* https://github.com/kosmos/awesome-generative-art (list of programming tools and theory)
-
-* https://opensource.org/osd (free and open software)
-
-* https://riseup.net/en/security/resources/radical-servers 
-
-* https://theodi.org/service/tools-resources/ (open data institute)
-
-* https://www.bellingcat.com/category/resources/how-tos/ (guides to open source tools)
-
-* https://myshadow.org/resources (data privacy and ethics)
-
-* https://beautifultrouble.org/resources/ (films, books, resources)
-
-* https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit (open source verification and investigation tools and methods)
-
-* https://beautifulrising.org/resources/other (resources on activism, digital security and movement media)
+* [Resources on activism, digital security and movement media](https://beautifulrising.org/resources/other)
