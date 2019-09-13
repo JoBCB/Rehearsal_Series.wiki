@@ -6,22 +6,22 @@
 
 * For an overview **on web functionalities** and overall syntax check the links: [HTML starter](https://glitch.com/~html-starter); [from W3 Schools](https://www.w3schools.com/html/html_examples.asp); [DevDocs](http://devdocs.io/javascript-function/); [HTML5](https://html5.org/); [Javascripting](https://glitch.com/edit/#!/javascripting?path=README.md:1:0).
 
-** Code editors:**
-* * * Suggested: Sublime Text or Atom;
-* * * https://teletype.atom.io/#getting-started  (collaborative writing appi part of ATOM)
-* * * https://glitch.com/create (web based collaborative programming environment )
+**Code editors and collaborative collaborative programming environments**
+* * * [Atom](https://atom.io/) or [Sublime Text](https://www.sublimetext.com/);
+* * * [Collaborative writing appi part of ATOM](https://teletype.atom.io/) 
+* * * [Web based collaborative programming environment ](https://glitch.com/create)
 
-**Web-based Live Coding Tools:**
+**Web-based Live Coding Tools**
 
-* * * https://creative-coding.decontextualize.com/ (Javascript on web console — tutorials)
-* * * https://gibber.cc/ + http://charlie-roberts.com/gibber/gibber-lib-js/  (online live coding tool 3D and other visual possibilities)
-* * * https://github.com/ojack/hydra + https://hydra-editor-v1.glitch.me/  (online live coding tool visuals based)
-* * * https://livecodingyoutube.github.io/ (online live coding tool using youtube visuals)
-* * *  https://livecodelab.net/ (online live coding tool 3D)
+* * * [Javascript on web console — tutorials](https://creative-coding.decontextualize.com/)
+* * * [Online live coding tool 3D and other visual possibilities](https://gibber.cc/) + [JS library](http://charlie-roberts.com/gibber/gibber-lib-js/)
+* * * [Online live coding tool visuals based](https://hydra-editor-v1.glitch.me/)
+* * * [Online live coding tool using youtube visuals](https://livecodingyoutube.github.io/)
+* * * [Online and "on-the-fly" 3D visuals ](https://livecodelab.net/)
 
 **Other:**
-* Online recording/ documentation tool: https://guide.webrecorder.io/
-* Links to open source libraries: https://libraries.io/
+* [Online recording/ documentation too](https://guide.webrecorder.io/)
+* [Links to a collection of open source libraries](https://libraries.io/)
 
 <br/>
 
@@ -46,6 +46,8 @@
 * https://prepostprint.org/doku.php/en/resources#tools (open tools for graphic designers)
 
 * http://osp.kitchen/tools/ (open tools for graphic designers)
+
+* http://www.designwritingresearch.org/free_fonts.html (free fonts)
 
 * http://designresources.party/ (online design resources)
 
