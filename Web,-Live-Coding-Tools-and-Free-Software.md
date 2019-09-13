@@ -44,26 +44,12 @@
 
 ### Further links:
 
-* [Links to a collection of open source libraries](https://libraries.io/)
-
-* [Various online design resources](http://designresources.party/)
-
-* [Study cases on open design](http://opendesignnow.org/index.html)
-
 * [Repository of open tools](https://nathanschneider.info/open-work/)
 
 * [Open data institute](https://theodi.org/service/tools-resources/)
 
 
-### FLOSS definitions:
-
-* [Open source definitions and licenses](https://opensource.org/licenses)
-* [CopyLeft](https://www.copyleft.org/)
-* [CC — creative commons](https://creativecommons.org/licenses/)
-
 ### FLOSS and Activism:
-
-* [Guides to open source tools for researchers by Bellingcat](https://www.bellingcat.com/category/resources/how-tos/)
 
 * [Collection of open-source tools, apps and services by Tactical Tech](https://myshadow.org/resources)
 
@@ -73,4 +59,4 @@
 
 * [Open source verification and investigation tools and methods](https://docs.google.com/document/d/1BfLPJpRtyq4RFtHJoNpvWQjmGnyVkfE2HYoICKOGguA/edit)
 
-* [Resources on activism, digital security and movement media](https://beautifulrising.org/resources/other)
+* [Activism, digital security and movement media](https://beautifulrising.org/resources/other)
