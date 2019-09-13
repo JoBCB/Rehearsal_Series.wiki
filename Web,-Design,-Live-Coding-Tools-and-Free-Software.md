@@ -44,6 +44,8 @@
 
 ### Further links:
 
+* [Links to a collection of open source coding libraries](https://libraries.io/)
+
 * [Repository of open tools](https://nathanschneider.info/open-work/)
 
 * [Open data institute](https://theodi.org/service/tools-resources/)
