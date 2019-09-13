@@ -1,6 +1,6 @@
 ### Resources
 
-##Web Programming
+## Web Programming
 
 * For an overview **on web functionalities** and overall syntax check the links: [HTML starter](https://glitch.com/~html-starter); [from W3 Schools](https://www.w3schools.com/html/html_examples.asp); [DevDocs](http://devdocs.io/javascript-function/); [HTML5](https://html5.org/); [Javascripting](https://glitch.com/edit/#!/javascripting?path=README.md:1:0).
 
@@ -11,7 +11,7 @@
 * * * [Collaborative writing appi part of ATOM](https://teletype.atom.io/) 
 * * * [Web based collaborative programming environment ](https://glitch.com/create)
 
-##Live Coding
+## Live Coding
 
 * [Live coding programming resources](https://github.com/toplap/awesome-livecoding)
 
@@ -34,7 +34,7 @@
 
 
 
-##Open Source Design Tools
+## Open Source Design Tools
 
 * [Open tools for graphic designers](https://prepostprint.org/doku.php/en/resources#tools) and [Open source publishing tools](http://osp.kitchen/tools/)
 
@@ -42,7 +42,7 @@
 
 
 
-###Further links:
+### Further links:
 
 * [Links to a collection of open source libraries](https://libraries.io/)
 
@@ -55,13 +55,13 @@
 * [Open data institute](https://theodi.org/service/tools-resources/)
 
 
-###FLOSS definitions:
+### FLOSS definitions:
 
 * [Open source definitions and licenses](https://opensource.org/licenses)
 * [CopyLeft](https://www.copyleft.org/)
 * [CC — creative commons](https://creativecommons.org/licenses/)
 
-###FLOSS and Activism:
+### FLOSS and Activism:
 
 * [Guides to open source tools for researchers by Bellingcat](https://www.bellingcat.com/category/resources/how-tos/)
 
