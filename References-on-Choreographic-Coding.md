@@ -18,8 +18,17 @@
 
 > A reflection on programming languages; live coding systems; free and open software: http://www.metamute.org/editorial/articles/all-problems-notation-will-be-solved-masses-0
 
+
+* [An introduction to scripting languages](https://en.wikipedia.org/wiki/Scripting_language)
+
+* [Esoteric programing concept](https://en.wikipedia.org/wiki/Esoteric_programming_language)
+
+* [Esoteric programing examples](https://esoteric.codes/)
+
+
 ## Choreography & Code 
 
+* [Choreo-Graphic-Coding](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html)
 
 * [Research project by K. Sichio choreographer and live coder](http://blog.sicchio.com/thesis/)
 
