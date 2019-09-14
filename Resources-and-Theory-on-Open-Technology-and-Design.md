@@ -1,4 +1,4 @@
-## Feminism Open Source Technologies and Design 
+## Feminism, Open Source Technologies and Design 
 
 * [Constant Collective](http://constantvzw.org/verlag)
 
@@ -16,7 +16,7 @@
 
 * [Poetic Computation](http://poeticcomputation.info/chapters/ch.1/)
 
-* [Web Manifesto](https://tools.ietf.org/html/draft-guerra-feminism-00)
+* [Web Feminism and protocols](https://tools.ietf.org/html/draft-guerra-feminism-00)
 
 * [Collective Actions](https://collectiveactions.tech/)
 
