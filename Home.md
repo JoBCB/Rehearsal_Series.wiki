@@ -16,7 +16,7 @@ A critical and exploratory approach to how the human movement, perception and em
 
 [Joana Chicau](http://joanachicau.com/), is a graphic designer, coder, researcher — with a background in dance. Her trans-disciplinary project interweaves web programming languages and environments with choreographic practices. In her practice she researches theintersection of the body with the constructed, designed, programmed environment, aiming at in widening the ways in whichdigital sciences is presented and made accessible to the public. She has been actively participating and organizing events with performances involving multi-location collaborative coding, algorithmic improvisation, open discussions on gender equality and activism. 
 
-**[more about the author](http://joanachicau.com/about.html)** 
+**[more about the author](http://joanachicau.com/about.html)** &
 
 **[recent news](https://twitter.com/BChicau).**
 
