@@ -8,17 +8,28 @@ The Rehearsal Series workshops offer a blueprint for exploring choreographic mea
 
 A critical and exploratory approach to how the human movement, perception and embodiment work may give artistic and programming practices new (and more critical) pointers.
 
+  **[Link to Rehearsal Series Website](http://joanachicau.com/rehearsal_series.html)** 
 
 <br/><br/>
 
-**About the author:**
+## About the author:
 
-My name is [Joana Chicau](http://joanachicau.com/about.html), I am a designer, live coder, researcher with a background in dance. I run a trans-disciplinary [research project](https://jobcb.github.io/) which interweaves media design and web environments with performance and choreographic practices. The project follows Free/Libre Open Source (Floss) models. 
+[Joana Chicau](http://joanachicau.com/), is a graphic designer, coder, researcher — with a background in dance. Her trans-disciplinary project interweaves web programming languages and environments with choreographic practices. In her practice she researches theintersection of the body with the constructed, designed, programmed environment, aiming at in widening the ways in whichdigital sciences is presented and made accessible to the public. She has been actively participating and organizing events with performances involving multi-location collaborative coding, algorithmic improvisation, open discussions on gender equality and activism. 
 
-Recent work includes an investigation on [Eshkol Wachman Movement Notation](https://joanachicau.x-temporary.org); a [new project on the Japanese dance expression Butoh](https://jobcb.github.io/ways_of_moving/butoh.html) and a project published on the [online VR Internet Moon Gallery](http://internetmoongallery.com/archive/JoanaChicau/Joana.html).
+**[more about the author](http://joanachicau.com/about.html)** 
 
-Since 2014 I have been integrating different communities within media art/ software studies /critique to create new alternative circuits within the technological sphere of programming languages; and the possible encounters with the sensory-motor structures that regulate our bodies and movements. Recently I started co-organizing [live coding events](https://worm.org/?s=live+coding) with a Q&A between the performers and the audience, which focused on issues of transparency, accessibility, inclusion and gender equality within this practices.
+**[recent news](https://twitter.com/BChicau).**
 
-**More details on past, present and future happenings please visit [here](https://jobcb.github.io/joana_chicau_cv.pdf) or [follow me here](https://twitter.com/BChicau).**
+## Examples of previous workshops:
 
-Recently published material on the research project: [an article](https://eyeondesign.aiga.org/dancing-with-the-screen-what-choreography-can-teach-ux-designers/); [an essay](http://2017.xcoax.org/pdf/xCoAx2017-Chicau.pdf) ; [an interview](https://curatingthecontemporary.org/2017/07/03/in-conversation-with-joana-chicau/).
+  ** [Media Choreographies](https://hackersanddesigners.nl/s/Summer_Academy_2018/p/Media_Choreographies:_rehearsal_series)
+  
+  ** [Post-digital Publishing Workshop](https://instrumentinventors.org/event/reading-room-28-post-digital-publishing-workshop/)
+  
+  ** [The Anatomies of an Art Catalogue](https://monoskop.org/Exhibition_Library#Joana_Chicau)
+  
+
+***
+
+  ** [Find here a complete list of Workshops & Lectures, Talks, Publications & Press, &&](http://joanachicau.com/joana_chicau_cv.pdf)
+
