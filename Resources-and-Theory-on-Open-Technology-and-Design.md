@@ -29,6 +29,8 @@
 
 * [Monoskop](https://monoskop.org/)
 
+* [Library Stack](https://www.librarystack.org/)
+
 * [Memory of the World](https://www.memoryoftheworld.org/blog/cat/catalog/)
 
 * [Public Domain Review](https://publicdomainreview.org/)
