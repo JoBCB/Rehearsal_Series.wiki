@@ -35,7 +35,11 @@
 
 * [Public Domain Review](https://publicdomainreview.org/)
 
-* [books, libraries, theory resources](http://pzwiki.wdka.nl/mediadesign/Interfacing_the_law#Resources)
+* [Open Culture](http://www.openculture.com/)
+
+* [Internet Archive](https://archive.org/)
+
+* [More on books, libraries, theory resources](http://pzwiki.wdka.nl/mediadesign/Interfacing_the_law#Resources)
 
 
 ### FLOSS definitions:
