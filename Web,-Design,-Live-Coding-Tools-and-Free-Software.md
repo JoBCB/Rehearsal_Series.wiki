@@ -22,6 +22,7 @@
 * * * [Javascript on web console — tutorials](https://creative-coding.decontextualize.com/)
 * * * [Online live coding tool 3D and other visual possibilities](https://gibber.cc/) + [JS library](http://charlie-roberts.com/gibber/gibber-lib-js/)
 * * * [Online live coding tool visuals based](https://hydra-editor-v1.glitch.me/)
+* * * [A collaborative console for hydra synth](https://pixeljam.glitch.me/)
 * * * [Online live coding tool using youtube visuals](https://livecodingyoutube.github.io/)
 * * * [Online and "on-the-fly" 3D visuals ](https://livecodelab.net/)
 * * * [Scripts and resources on shaders](https://www.shadertoy.com/)
