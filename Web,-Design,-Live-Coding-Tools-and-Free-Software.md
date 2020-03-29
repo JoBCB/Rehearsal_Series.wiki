@@ -17,6 +17,8 @@
 
 * [Live coding hub](https://toplap.org/)
 
+* [Live Streamed live coding performances](http://equinox.eulerroom.com/schedule.html)
+
 **Web-based Live Coding Tools**
 
 * * * [Javascript on web console — tutorials](https://creative-coding.decontextualize.com/)
