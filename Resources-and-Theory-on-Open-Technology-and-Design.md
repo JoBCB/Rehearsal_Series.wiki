@@ -18,6 +18,8 @@
 
 * [Web Feminism and protocols](https://tools.ietf.org/html/draft-guerra-feminism-00)
 
+* [Data Feminism readers](https://bookbook.pubpub.org/data-feminism)
+
 * [Collective Actions](https://collectiveactions.tech/)
 
 * [Conversation Tools](http://conversations.tools)
