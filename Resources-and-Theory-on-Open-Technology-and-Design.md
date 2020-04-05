@@ -14,6 +14,8 @@
 
 * [Feminist Internet](https://feministinternet.org/)
 
+* [A DIY Guide to Feminist Cybersecurity](https://hackblossom.org/cybersecurity/)
+
 * [Poetic Computation](http://poeticcomputation.info/chapters/ch.1/)
 
 * [Web Feminism and protocols](https://tools.ietf.org/html/draft-guerra-feminism-00)
