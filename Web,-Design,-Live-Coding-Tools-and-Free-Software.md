@@ -21,6 +21,7 @@
 
 **Web-based Live Coding Tools**
 
+* * * [Javascript info](https://javascript.info/)
 * * * [Javascript on web console — tutorials](https://creative-coding.decontextualize.com/)
 * * * [Online live coding tool 3D and other visual possibilities](https://gibber.cc/) + [JS library](http://charlie-roberts.com/gibber/gibber-lib-js/)
 * * * [Online live coding tool visuals based](https://hydra-editor-v1.glitch.me/)
