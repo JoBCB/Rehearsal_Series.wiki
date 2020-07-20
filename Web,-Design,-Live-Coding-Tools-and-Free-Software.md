@@ -15,20 +15,21 @@
 
 * [Live coding programming resources](https://github.com/toplap/awesome-livecoding)
 
-* [Live coding hub](https://toplap.org/)
+* [Live coding hub: TopLap](https://toplap.org/)
 
-* [Live Streamed live coding performances](http://equinox.eulerroom.com/schedule.html)
+* [Live Streamed live coding performances: Eulerroom](http://equinox.eulerroom.com/schedule.html)
 
 **Web-based Live Coding Tools**
 
 * * * [Javascript info](https://javascript.info/)
 * * * [Javascript on web console — tutorials](https://creative-coding.decontextualize.com/)
-* * * [Online live coding tool 3D and other visual possibilities](https://gibber.cc/) + [JS library](http://charlie-roberts.com/gibber/gibber-lib-js/)
-* * * [Online live coding tool visuals based](https://hydra-editor-v1.glitch.me/)
-* * * [A collaborative console for hydra synth](https://pixeljam.glitch.me/)
-* * * [Online live coding tool using youtube visuals](https://livecodingyoutube.github.io/)
-* * * [Online and "on-the-fly" 3D visuals ](https://livecodelab.net/)
-* * * [Scripts and resources on shaders](https://www.shadertoy.com/)
+* * * [Gibber — online live coding tool 3D and other visual possibilities](https://gibber.cc/) + [JS library](http://charlie-roberts.com/gibber/gibber-lib-js/)
+* * * [Hydra— online live coding tool visuals based](https://hydra-editor-v1.glitch.me/)
+* * * [Pixeljam — collaborative console for hydra synth](https://pixeljam.glitch.me/)
+* * * [Livecodingyoutube — nline live coding tool using youtube visuals](https://livecodingyoutube.github.io/)
+* * * [Live Code Lab — online and "on-the-fly" 3D visuals ](https://livecodelab.net/)
+* * * [Livecoder.net — online live coding tool](http://livecoder.net/)
+* * * [Shadertoy — scripts and resources on shaders](https://www.shadertoy.com/)
 * * * [List of programming tools and theory on generative art](https://github.com/kosmos/awesome-generative-art)
 
 * * * [Glossary on choreo-graphic-coding for the web console](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html)
