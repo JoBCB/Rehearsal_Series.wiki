@@ -32,11 +32,11 @@
 
 * [Research project by K. Sichio choreographer and live coder](http://blog.sicchio.com/thesis/)
 
-* [Community and projects on choreography and technology](http://choreographiccoding.org/)
+* [Choreographic Coding Labs — community projects on choreography and tech](http://choreographiccoding.org/)
 
-* [Community and projects on choreography and technology](http://metabody.eu/)
+* [Metabody — community projects on choreography and tech](http://metabody.eu/)
 
-* [Dance and data](http://motionbank.org/en/content/scores)
+* [Motion Bank on Dance Data](http://motionbank.org/en/content/scores)
 
 * [Publication focus on the intersection of dance and code](https://fleeimmediately.com/02-danceandcode/dancefloor.html)
 
