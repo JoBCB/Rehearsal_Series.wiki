@@ -44,7 +44,7 @@
 
 
 
-## More on Choreography & Dance 
+## More on Choreographic Scores & Dance 
 
 * Chronopolitics of disappearance, dance, Louis XIV, the acquisition of choreography, testimonial power, object-oriented ontologies, choreopolicing, the writing of movement, and selfies. [André Lepecki](https://www.macba.cat/en/audio-rwm-andre-lepecki)
 
@@ -54,18 +54,18 @@
 
 * [PROPOSITIONS: To dance differently by Michael Klien, 2012](https://www.culturebot.org/wp-content/uploads/2013/07/Klien_propositions.pdf) 
 
-* [On dance scores and performance documentation](http://mindthedance.com/#article/132/dance-notation)
+* [Mind the Dance — on dance scores and performance documentation](http://mindthedance.com/#article/132/dance-notation)
 
-* [On movement notation](http://www.choreo-graphic-figures.net/wp-content/uploads/2017/04/Choreo-graphic-Figures_publication_extract.pdf)
+* [Choreo-Graphic-Figures — On movement notation](http://www.choreo-graphic-figures.net/wp-content/uploads/2017/04/Choreo-graphic-Figures_publication_extract.pdf)
 
-* [Dance scores and concepts](http://www.encyclopediedelaparole.org)
+* [Encyclopedie de la Parole](http://www.encyclopediedelaparole.org)
 
-* [Dance references and theory](http://intermsofperformance.site/keywords)
+* [In terms of Performance — Dance references and theory](http://intermsofperformance.site/keywords)
 
 * [Theory and practice on choreographic technology](http://wellcomecollection.org/thinkingwiththebody)
 
-* [Dance scores](http://www.theconceptbank.org)
+* [The Concept Bank Dance scores](http://www.theconceptbank.org)
 
-* [Dance video repository](http://ubu.com/dance/)
+* [UBU Web Dance Video Repository](http://ubu.com/dance/)
 
-* [Video collection](http://www.sadlerswells.com/screen)
+* [Sadlerswells Video collection](http://www.sadlerswells.com/screen)
