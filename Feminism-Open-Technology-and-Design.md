@@ -22,6 +22,8 @@
 
 * [Data Feminism readers](https://bookbook.pubpub.org/data-feminism)
 
+* [Woman in Media](https://www.ktpress.co.uk/index.asp)
+
 * [Collective Actions](https://collectiveactions.tech/)
 
 * [Conversation Tools](http://conversations.tools)
