@@ -66,6 +66,10 @@
 
 * [The Concept Bank Dance scores](http://www.theconceptbank.org)
 
+* [CINEDANS WEB](hhttp://cinedans.nl/web/)
+
 * [UBU Web Dance Video Repository](http://ubu.com/dance/)
 
 * [Sadlerswells Video collection](http://www.sadlerswells.com/screen)
+
+* [Mobile choreography](https://www.mobilechoreography.org/)
