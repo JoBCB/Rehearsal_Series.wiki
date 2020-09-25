@@ -66,7 +66,7 @@
 
 * [The Concept Bank Dance scores](http://www.theconceptbank.org)
 
-* [CINEDANS WEB](hhttp://cinedans.nl/web/)
+* [CINEDANS WEB](http://cinedans.nl/web/)
 
 * [UBU Web Dance Video Repository](http://ubu.com/dance/)
 
