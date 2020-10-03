@@ -42,6 +42,7 @@
 
 * [Crypto Dance](http://www.ooooo.be/cryptodance/references.html)
 
+* [Movement-Moving Machines: Dancing the Digital](http://avant.org/project/dancing-the-digital/)
 
 
 ## More on Choreographic Scores & Dance 
