@@ -20,6 +20,8 @@
 
 * [Web Feminism and protocols](https://tools.ietf.org/html/draft-guerra-feminism-00)
 
+* [Cyber Feminism Index](https://cyberfeminismindex.com/)
+
 * [Data Feminism readers](https://bookbook.pubpub.org/data-feminism)
 
 * [Woman in Media](https://www.ktpress.co.uk/index.asp)
