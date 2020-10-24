@@ -30,7 +30,7 @@
 
 * [Conversation Tools](http://conversations.tools)
 
-* [A network of artists, musicians and designers using, teaching, learning, writing free software as part of their practice](http://eightycolumn.net/ )
+* [A network of artists, musicians and designers using, teaching, learning, writing free software as part of their practice](http://eightycolumn.net/)
 
 
 ## Open source databases and archives
@@ -72,7 +72,7 @@
 
 * [Study cases on open design](http://opendesignnow.org/index.html)
 
-* [Artis Open Source](http://www.artisopensource.net/research-and-publications)
+* [Artists Open Source](http://www.artisopensource.net/research-and-publications)
 
 * [Further references on open-systems](http://v2.nl/events/open-systems)
 
