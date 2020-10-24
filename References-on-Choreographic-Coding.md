@@ -3,9 +3,9 @@
 
 > "Choreography is the term that presides over a class of ideas: an idea is perhaps in this case a thought or suggestion as to a possible course of action. " at [Choreographic Objects by William Forsythe](http://www.williamforsythe.com/essay.html)
 
+> [Counter-Dancing, by Shintaro Miyazaki](https://www.degruyter.com/view/book/9783035622164/10.1515/9783035622164-034.xml)
 
 > "Algorhythm = Algorithm + Rhythm (...) are  the  timing  effects  of  computation.  Such  processes  are  micro-events,  which  operate  on scales  and  levels  that  are  usually  below  or  beyond  our  perceptual  threshold.  Still,  they  are ubiquitous  and  operate  across  all  aspects  of  our  life. " at [ALGORHYTHMICS - A Diffractive Approach for Understanding Computation by Shintaro Miyazaki](https://irf.fhnw.ch/bitstream/handle/11654/26375/23miyazakiShintaro.pdf?sequence=1)
-
 
 > "Live coding practitioners ask the audience to share the risk and the fascination of live making. By emphasising the risk of such making, these practices deliberately expose the body in flux, the body in constant negotiation with the environment and the instrument, itself in flux." at [The Pontydian Performance, The Performative Layer by Franziska Schroeder](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EF8529949EDC2CC4B47F758A033F9786/S1355771809000247a.pdf/pontydian_performance_the_performative_layer.pdf)
 
