@@ -38,11 +38,13 @@
 
 * [Motion Bank on Dance Data](http://motionbank.org/en/content/scores)
 
+* [TheBallet.XYZ by Maxwell Neely-Cohen](http://theballet.xyz/)
+
 * [Publication focus on the intersection of dance and code](https://fleeimmediately.com/02-danceandcode/dancefloor.html)
 
 * [Crypto Dance](http://www.ooooo.be/cryptodance/references.html)
 
-* [Movement-Moving Machines: Dancing the Digital](http://avant.org/project/dancing-the-digital/)
+* [Moving Machines: Dancing the Digital](http://avant.org/project/dancing-the-digital/)
 
 
 ## More on Choreographic Scores & Dance 
@@ -63,9 +65,9 @@
 
 * [In terms of Performance — Dance references and theory](http://intermsofperformance.site/keywords)
 
-* [Theory and practice on choreographic technology](http://wellcomecollection.org/thinkingwiththebody)
+* [Thinking with the Body by Wayne Mcgregor and The Wellcome Collection](https://waynemcgregor.com/research/thinking-with-the-body-wellcome-exhibition)
 
-* [The Concept Bank Dance scores](http://www.theconceptbank.org)
+* [The Concept Bank Dance Scores](http://www.theconceptbank.org)
 
 * [CINEDANS WEB](http://cinedans.nl/web/)
 
