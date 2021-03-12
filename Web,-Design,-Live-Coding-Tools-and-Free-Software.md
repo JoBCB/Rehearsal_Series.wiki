@@ -37,7 +37,7 @@
 * [Archive on Net Art](https://anthology.rhizome.org)
 * [Online recording/ documentation too](https://guide.webrecorder.io/)
 
-
+* [(one of many) list of Creative Coding Practitioners](https://kinopio.club/creative-coding-map-DptSBIt3CKogYKNY6dj0F)
 
 ## Open Source Design Tools
 
