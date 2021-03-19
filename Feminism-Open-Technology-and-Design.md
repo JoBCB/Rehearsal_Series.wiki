@@ -26,6 +26,24 @@
 
 * [Woman in Media](https://www.ktpress.co.uk/index.asp)
 
+* [CyberF by constantvzw](https://cyberf.constantvzw.org/book/)
+
+* [Feminist Search Tool](https://feministsearchtool.nl)
+
+* [Revisiting Cyberfeminism by C. Sollfrank](https://artwarez.org/uploads/media/Sollfrank-Revisiting_Cyberfeminism.pdf]
+
+* [Posthuman Feminist Theory by Rosi Braidotti](https://rosibraidotti.com/publications/posthuman-feminist-theory/)
+
+* [forms-of-ongoingness video](http://creatingcommons.zhdk.ch/forms-of-ongoingness/)
+
+* [Gender Diversity podcast](https://soundcloud.com/genderdivresityunikassel/femke-snelting-audio-cfplus)
+
+* [Femtechnet Manifesto](https://femtechnet.org/publications/manifesto/)
+
+* [Feminist Publishing article](https://eyeondesign.aiga.org/the-feminist-findings-zine-uncovers-forgotten-histories-of-feminist-publishing/)
+
+* [Feminist Library](http://feministlibrary.co.uk/resources/)
+
 * [Collective Actions](https://collectiveactions.tech/)
 
 * [Conversation Tools](http://conversations.tools)
