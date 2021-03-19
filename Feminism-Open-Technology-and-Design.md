@@ -30,7 +30,7 @@
 
 * [Feminist Search Tool](https://feministsearchtool.nl)
 
-* [Revisiting Cyberfeminism by C. Sollfrank](https://artwarez.org/uploads/media/Sollfrank-Revisiting_Cyberfeminism.pdf]
+* [Revisiting Cyberfeminism by C. Sollfrank](https://artwarez.org/uploads/media/Sollfrank-Revisiting_Cyberfeminism.pdf)
 
 * [Posthuman Feminist Theory by Rosi Braidotti](https://rosibraidotti.com/publications/posthuman-feminist-theory/)
 
