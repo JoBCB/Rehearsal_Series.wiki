@@ -31,6 +31,7 @@
 * * * [Livecoder.net — online live coding tool](http://livecoder.net/)
 * * * [Shadertoy — scripts and resources on shaders](https://www.shadertoy.com/)
 * * * [List of programming tools and theory on generative art](https://github.com/kosmos/awesome-generative-art)
+* * * [liveJS.network](https://livejs.network/)
 
 * * * [Glossary on choreo-graphic-coding for the web console](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html)
 
