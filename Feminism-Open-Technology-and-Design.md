@@ -4,6 +4,8 @@
 
 * [Data Browser](http://www.data-browser.net/)
 
+* [Conversation Tools](http://conversations.tools)
+
 * [Libre Graphics Reader](http://reader.lgru.net/pages/index)
 
 * [Interface Critique](http://interfacecritique.net)
@@ -44,9 +46,10 @@
 
 * [Feminist Library](http://feministlibrary.co.uk/resources/)
 
+* [HashtagFeminism](https://www.hashtagfeminism.com/research)
+
 * [Collective Actions](https://collectiveactions.tech/)
 
-* [Conversation Tools](http://conversations.tools)
 
 * [A network of artists, musicians and designers using, teaching, learning, writing free software as part of their practice](http://eightycolumn.net/)
 
