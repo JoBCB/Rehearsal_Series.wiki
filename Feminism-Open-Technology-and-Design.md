@@ -44,6 +44,8 @@
 
 * [Feminist Publishing article](https://eyeondesign.aiga.org/the-feminist-findings-zine-uncovers-forgotten-histories-of-feminist-publishing/)
 
+* [Feministart Coalition resources](https://feministartcoalition.org/resources)
+
 * [Feminist Library](http://feministlibrary.co.uk/resources/)
 
 * [HashtagFeminism](https://www.hashtagfeminism.com/research)
