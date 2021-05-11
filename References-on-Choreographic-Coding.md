@@ -3,7 +3,7 @@
 
 > "Choreography is the term that presides over a class of ideas: an idea is perhaps in this case a thought or suggestion as to a possible course of action. " at [Choreographic Objects by William Forsythe](http://www.williamforsythe.com/essay.html)
 
-> [Counter-Dancing, by Shintaro Miyazaki](https://www.degruyter.com/view/book/9783035622164/10.1515/9783035622164-034.xml)
+> [Counter-Dancing, by Shintaro Miyazaki](https://www.degruyter.com/document/doi/10.1515/9783035622164-023/html)
 
 > "Algorhythm = Algorithm + Rhythm (...) are  the  timing  effects  of  computation.  Such  processes  are  micro-events,  which  operate  on scales  and  levels  that  are  usually  below  or  beyond  our  perceptual  threshold.  Still,  they  are ubiquitous  and  operate  across  all  aspects  of  our  life. " at [ALGORHYTHMICS - A Diffractive Approach for Understanding Computation by Shintaro Miyazaki](https://irf.fhnw.ch/bitstream/handle/11654/26375/23miyazakiShintaro.pdf?sequence=1)
 
