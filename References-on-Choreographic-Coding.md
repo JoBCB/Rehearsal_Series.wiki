@@ -63,6 +63,8 @@
 
 * [Encyclopedie de la Parole](http://www.encyclopediedelaparole.org)
 
+* [Performance Lexicon](https://lexicon.psi-web.org/encyclopedia/)
+
 * [In terms of Performance — Dance references and theory](http://intermsofperformance.site/keywords)
 
 * [Thinking with the Body by Wayne Mcgregor and The Wellcome Collection](https://waynemcgregor.com/research/thinking-with-the-body-wellcome-exhibition)
