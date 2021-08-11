@@ -46,8 +46,10 @@
 
 * [Moving Machines: Dancing the Digital](http://avant.org/project/dancing-the-digital/)
 
+* [Franziska Aigner Robin Mackay John Gerrard ](https://www.urbanomic.com/document/gesture-as-playlist/)
 
-## More on Choreographic Scores & Dance 
+
+## More on Choreographic Dance Scores 
 
 * Chronopolitics of disappearance, dance, Louis XIV, the acquisition of choreography, testimonial power, object-oriented ontologies, choreopolicing, the writing of movement, and selfies. [André Lepecki](https://www.macba.cat/en/audio-rwm-andre-lepecki)
 
