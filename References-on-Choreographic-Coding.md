@@ -30,6 +30,8 @@
 
 * [Choreo-Graphic-Coding](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html)
 
+* [Performing Software](https://constantvzw.org/wefts/performingsoftware.en.html)
+
 * [Research project by K. Sichio choreographer and live coder](http://blog.sicchio.com/thesis/)
 
 * [Choreographic Coding Labs — community projects on choreography and tech](http://choreographiccoding.org/)
