@@ -34,6 +34,7 @@
 * * * [List of programming tools and theory on generative art](https://github.com/kosmos/awesome-generative-art)
 * * * [liveJS.network](https://livejs.network/)
 
+
 * * * [Glossary on choreo-graphic-coding for the web console](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html)
 
 * [Archive on Net Art](https://anthology.rhizome.org)
@@ -42,6 +43,8 @@
 * [(one of many) list of Creative Coding Practitioners](https://kinopio.club/creative-coding-map-DptSBIt3CKogYKNY6dj0F)
 
 ## Open Source Design Tools
+
+* * * [CodexDesign](https://codexdesign.org/)
 
 * [Open tools for graphic designers](https://prepostprint.org/doku.php/en/resources#tools) and [Open source publishing tools](http://osp.kitchen/tools/)
 
