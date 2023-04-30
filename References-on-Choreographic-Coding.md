@@ -28,6 +28,8 @@
 
 ## Choreography & Code 
 
+* [Live Coding Movement Interactions](https://codajs.netlify.app/)
+
 * [Choreo-Graphic-Coding](http://pzwart1.wdka.hro.nl/~jo/notebook/series/glossary.html)
 
 * [Performing Software](https://constantvzw.org/wefts/performingsoftware.en.html)
