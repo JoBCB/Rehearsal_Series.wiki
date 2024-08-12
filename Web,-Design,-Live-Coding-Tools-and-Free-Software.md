@@ -26,6 +26,7 @@
 * * * [Hydra— online live coding tool visuals based](https://hydra-editor-v1.glitch.me/)
 * * * [Pixeljam — collaborative console for hydra synth](https://pixeljam.glitch.me/)
 * * * [Gibber — online live coding tool 3D and other visual possibilities](https://gibber.cc/) + [JS library](http://charlie-roberts.com/gibber/gibber-lib-js/)
+* * * [Live Coding  3D avatars](https://dktr0.github.io/LocoMotion/)
 * * * [Live Coding Movement Interactions](https://codajs.netlify.app/)
 * * * [Live Coding Node based editor](https://nodysseus.io/)
 * * * [Livecodingyoutube — nline live coding tool using youtube visuals](https://livecodingyoutube.github.io/)
